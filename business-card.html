@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Julian IT Business Card</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        align-items: center;
+        background: #e8edf4;
+        display: grid;
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        gap: 24px;
+        justify-items: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 30px;
+      }
+      .card {
+        border-radius: 8px;
+        box-shadow: 0 18px 40px rgba(23,32,51,.16);
+        height: 315px;
+        overflow: hidden;
+        width: 560px;
+      }
+      .front {
+        align-items: center;
+        background: #ffffff;
+        border: 1px solid #d9e0ea;
+        display: flex;
+        justify-content: center;
+        padding: 34px;
+      }
+      .front img {
+        max-width: 410px;
+        width: 100%;
+      }
+      .back {
+        background: #172033;
+        color: #ffffff;
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+      }
+      .panel {
+        background: #1e5bff;
+        display: grid;
+        place-items: center;
+        padding: 28px;
+      }
+      .panel img {
+        width: 135px;
+      }
+      .details {
+        padding: 34px;
+      }
+      h1 {
+        font-size: 27px;
+        line-height: 1.05;
+        margin: 0 0 8px;
+      }
+      p {
+        color: rgba(255,255,255,.72);
+        line-height: 1.45;
+        margin: 0 0 20px;
+      }
+      .line {
+        border-top: 1px solid rgba(255,255,255,.16);
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 11px 0;
+      }
+      .line span:first-child {
+        color: rgba(255,255,255,.65);
+      }
+      .line span:last-child {
+        font-weight: 800;
+        text-align: right;
+      }
+      @media print {
+        body { background: #ffffff; }
+        .card { box-shadow: none; page-break-after: always; }
+      }
+      @media (max-width: 640px) {
+        .card { height: auto; width: 100%; }
+        .back { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="card front" aria-label="Business card front">
+      <img src="assets/julian-it-logo.svg" alt="Julian IT logo">
+    </section>
+    <section class="card back" aria-label="Business card back">
+      <div class="panel">
+        <img src="assets/julian-it-icon.svg" alt="Julian IT icon">
+      </div>
+      <div class="details">
+        <h1>Julian IT</h1>
+        <p>Computer repairs made simple</p>
+        <div class="line"><span>Phone</span><span>+27 72 596 8603</span></div>
+        <div class="line"><span>Email</span><span>jptecksolutions269@gmail.com</span></div>
+        <div class="line"><span>Area</span><span>Mossel Bay</span></div>
+        <div class="line"><span>Services</span><span>Repairs, upgrades, IT support</span></div>
+      </div>
+    </section>
+  </body>
+</html>

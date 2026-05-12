@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Julian IT | Computer Repairs Made Simple</title>
+    <meta
+      name="description"
+      content="Julian IT provides reliable computer repairs, upgrades, virus removal, Windows setup, data backup, and small business IT support."
+    >
+    <style>
+      :root {
+        --blue: #1e5bff;
+        --blue-dark: #163fc0;
+        --ink: #172033;
+        --muted: #5b667a;
+        --line: #d9e0ea;
+        --soft: #f3f6f9;
+        --green: #1fb765;
+        --white: #ffffff;
+        --shadow: 0 18px 42px rgba(23, 32, 51, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        color: var(--ink);
+        background: var(--white);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .topbar {
+        border-bottom: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.94);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .nav {
+        align-items: center;
+        display: flex;
+        gap: 24px;
+        justify-content: space-between;
+        margin: 0 auto;
+        max-width: 1120px;
+        min-height: 72px;
+        padding: 0 22px;
+      }
+
+      .brand {
+        align-items: center;
+        display: flex;
+        gap: 12px;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
+
+      .brand-mark {
+        align-items: center;
+        background: var(--blue);
+        border-radius: 8px;
+        color: var(--white);
+        display: grid;
+        font-size: 18px;
+        height: 42px;
+        place-items: center;
+        width: 42px;
+      }
+
+      .brand-mark img {
+        display: block;
+        height: 42px;
+        width: 42px;
+      }
+
+      .brand span:last-child {
+        font-size: 20px;
+      }
+
+      .nav-links {
+        align-items: center;
+        display: flex;
+        gap: 20px;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      .nav-links a:hover {
+        color: var(--blue);
+      }
+
+      .button {
+        align-items: center;
+        border-radius: 8px;
+        display: inline-flex;
+        font-weight: 800;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 18px;
+      }
+
+      .button.primary {
+        background: var(--blue);
+        color: var(--white);
+      }
+
+      .button.primary:hover {
+        background: var(--blue-dark);
+      }
+
+      .button.secondary {
+        border: 1px solid var(--line);
+        color: var(--ink);
+      }
+
+      .hero {
+        background:
+          linear-gradient(90deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.86) 52%, rgba(255, 255, 255, 0.2)),
+          url("assets/repair-workbench.svg");
+        background-position: center;
+        background-size: cover;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .hero-inner {
+        display: grid;
+        gap: 36px;
+        grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.75fr);
+        margin: 0 auto;
+        max-width: 1120px;
+        min-height: calc(100vh - 72px);
+        padding: 70px 22px 58px;
+      }
+
+      .hero-copy {
+        align-self: center;
+        max-width: 650px;
+      }
+
+      .eyebrow {
+        color: var(--blue);
+        font-size: 13px;
+        font-weight: 900;
+        margin: 0 0 14px;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        font-size: clamp(42px, 6vw, 78px);
+        line-height: 0.96;
+        margin: 0;
+      }
+
+      .lead {
+        color: var(--muted);
+        font-size: 20px;
+        line-height: 1.55;
+        margin: 24px 0 0;
+        max-width: 590px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 30px;
+      }
+
+      .quick-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 26px;
+      }
+
+      .quick-list span {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 800;
+        padding: 9px 12px;
+      }
+
+      .hero-panel {
+        align-self: end;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        padding: 22px;
+      }
+
+      .hero-panel h2 {
+        font-size: 20px;
+        margin: 0 0 14px;
+      }
+
+      .status-list {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+      }
+
+      .status-list li {
+        align-items: center;
+        display: flex;
+        gap: 12px;
+        list-style: none;
+      }
+
+      .check {
+        align-items: center;
+        background: rgba(31, 183, 101, 0.12);
+        border-radius: 50%;
+        color: var(--green);
+        display: grid;
+        flex: 0 0 28px;
+        font-weight: 900;
+        height: 28px;
+        place-items: center;
+        width: 28px;
+      }
+
+      section {
+        padding: 68px 22px;
+      }
+
+      .container {
+        margin: 0 auto;
+        max-width: 1120px;
+      }
+
+      .section-title {
+        font-size: clamp(30px, 4vw, 44px);
+        line-height: 1.08;
+        margin: 0 0 12px;
+      }
+
+      .section-subtitle {
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.55;
+        margin: 0;
+        max-width: 690px;
+      }
+
+      .services-grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin-top: 30px;
+      }
+
+      .service-card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        min-height: 148px;
+        padding: 20px;
+      }
+
+      .service-icon {
+        color: var(--blue);
+        font-size: 25px;
+        line-height: 1;
+        margin-bottom: 16px;
+      }
+
+      .service-card h3 {
+        font-size: 17px;
+        margin: 0 0 8px;
+      }
+
+      .service-card p {
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .band {
+        background: var(--soft);
+        border-bottom: 1px solid var(--line);
+        border-top: 1px solid var(--line);
+      }
+
+      .pricing {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 30px;
+      }
+
+      .price-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+      }
+
+      .price-card strong {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .price {
+        color: var(--blue);
+        font-size: 28px;
+        font-weight: 900;
+        margin-bottom: 12px;
+      }
+
+      .price-card p {
+        color: var(--muted);
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .contact {
+        display: grid;
+        gap: 28px;
+        grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.7fr);
+      }
+
+      .contact-box {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 24px;
+      }
+
+      .contact-box p {
+        color: var(--muted);
+        line-height: 1.6;
+        margin: 0 0 16px;
+      }
+
+      .detail {
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 15px 0;
+      }
+
+      .detail:last-child {
+        padding-bottom: 0;
+      }
+
+      .detail span:first-child {
+        color: var(--muted);
+        font-weight: 700;
+      }
+
+      .detail span:last-child {
+        font-weight: 900;
+        text-align: right;
+      }
+
+      footer {
+        background: var(--ink);
+        color: var(--white);
+        padding: 28px 22px;
+      }
+
+      .footer-inner {
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin: 0 auto;
+        max-width: 1120px;
+      }
+
+      .footer-inner p {
+        color: rgba(255, 255, 255, 0.72);
+        margin: 0;
+      }
+
+      @media (max-width: 860px) {
+        .nav {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 14px;
+          padding-bottom: 16px;
+          padding-top: 16px;
+        }
+
+        .nav-links {
+          flex-wrap: wrap;
+        }
+
+        .hero-inner,
+        .contact {
+          grid-template-columns: 1fr;
+          min-height: auto;
+        }
+
+        .hero-panel {
+          align-self: stretch;
+        }
+
+        .services-grid,
+        .pricing {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 560px) {
+        .nav-links a:not(.button) {
+          display: none;
+        }
+
+        .hero-inner {
+          padding-top: 48px;
+        }
+
+        .lead {
+          font-size: 17px;
+        }
+
+        .services-grid,
+        .pricing {
+          grid-template-columns: 1fr;
+        }
+
+        .actions .button {
+          width: 100%;
+        }
+
+        .footer-inner {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Julian IT home">
+          <span class="brand-mark"><img src="assets/julian-it-icon.svg" alt=""></span>
+          <span>Julian IT</span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+          <a class="button primary" href="https://wa.me/27725968603">WhatsApp</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Local computer repair and IT support</p>
+            <h1 id="hero-title">Julian IT</h1>
+            <p class="lead">
+              Computer repairs made simple. Get reliable help with slow laptops,
+              broken desktops, virus problems, Windows setup, upgrades, backups,
+              printers, Wi-Fi, and everyday IT issues.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="https://wa.me/27725968603">Book a repair</a>
+              <a class="button secondary" href="#services">View services</a>
+            </div>
+            <div class="quick-list" aria-label="Popular services">
+              <span>Repairs</span>
+              <span>Virus removal</span>
+              <span>Upgrades</span>
+              <span>Small business support</span>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Service highlights">
+            <h2>What customers can expect</h2>
+            <ul class="status-list">
+              <li><span class="check">✓</span><span>Clear diagnosis before work starts</span></li>
+              <li><span class="check">✓</span><span>Honest pricing and practical advice</span></li>
+              <li><span class="check">✓</span><span>Home, student, and small business support</span></li>
+              <li><span class="check">✓</span><span>Fast help by call, WhatsApp, or booking</span></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="container">
+          <h2 class="section-title">Computer help that gets straight to the problem.</h2>
+          <p class="section-subtitle">
+            Julian IT handles the common computer issues that slow down work,
+            school, business, and daily life.
+          </p>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon">▣</div>
+              <h3>Laptop and desktop repairs</h3>
+              <p>Fault checks, performance issues, startup problems, and general repair support.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">●</div>
+              <h3>Virus removal</h3>
+              <p>Malware cleanup, security checks, browser fixes, and safer computer setup.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">◆</div>
+              <h3>Windows setup</h3>
+              <p>Windows installation, software setup, drivers, updates, and account configuration.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">▲</div>
+              <h3>Upgrades</h3>
+              <p>Memory, storage, SSD upgrades, and performance improvements for older machines.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">▰</div>
+              <h3>Backup support</h3>
+              <p>Data backup planning, file transfers, and recovery guidance where possible.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">◐</div>
+              <h3>Printer and Wi-Fi setup</h3>
+              <p>Connection issues, printer setup, router support, and basic network troubleshooting.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">▱</div>
+              <h3>Remote support</h3>
+              <p>Quick help for software settings, email, updates, and everyday computer problems.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">✚</div>
+              <h3>Small business IT</h3>
+              <p>Support for office computers, software setup, backups, and practical IT maintenance.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="pricing">
+        <div class="container">
+          <h2 class="section-title">Simple starter pricing.</h2>
+          <p class="section-subtitle">
+            Replace these amounts with your final prices. Keeping prices clear
+            helps customers contact you with confidence.
+          </p>
+
+          <div class="pricing">
+            <article class="price-card">
+              <strong>Diagnosis</strong>
+              <div class="price">From R150</div>
+              <p>Initial inspection, fault check, and repair recommendation.</p>
+            </article>
+            <article class="price-card">
+              <strong>Software repair</strong>
+              <div class="price">From R300</div>
+              <p>Cleanup, setup, Windows issues, software installs, and troubleshooting.</p>
+            </article>
+            <article class="price-card">
+              <strong>Business support</strong>
+              <div class="price">From R450</div>
+              <p>Hourly support for small offices, remote help, and maintenance.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container contact">
+          <div>
+            <h2 class="section-title">Need your computer fixed?</h2>
+            <p class="section-subtitle">
+              Send a message with the computer type, the problem, and when it started.
+              Julian IT will reply with the next step.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="https://wa.me/27725968603">WhatsApp Julian IT</a>
+              <a class="button secondary" href="mailto:jptecksolutions269@gmail.com">Email us</a>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <p>
+              Update these details with your real phone number, email address,
+              service area, and opening hours.
+            </p>
+            <div class="detail">
+              <span>Phone</span>
+              <span>+27 72 596 8603</span>
+            </div>
+            <div class="detail">
+              <span>Email</span>
+              <span>jptecksolutions269@gmail.com</span>
+            </div>
+            <div class="detail">
+              <span>Area</span>
+              <span>Mossel Bay</span>
+            </div>
+            <div class="detail">
+              <span>Hours</span>
+              <span>Mon-Sat</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <strong>Julian IT</strong>
+        <p>Computer repairs made simple.</p>
+      </div>
+    </footer>
+  </body>
+</html>

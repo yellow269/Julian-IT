@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Julian IT Flyer</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        align-items: center;
+        background: #e8edf4;
+        color: #172033;
+        display: flex;
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        justify-content: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 28px;
+      }
+
+      .flyer {
+        background: #ffffff;
+        border: 1px solid #ccd5e0;
+        border-radius: 8px;
+        box-shadow: 0 22px 50px rgba(23, 32, 51, 0.16);
+        min-height: 842px;
+        overflow: hidden;
+        width: min(100%, 595px);
+      }
+
+      .top {
+        background: #1e5bff;
+        color: #ffffff;
+        padding: 44px 42px;
+      }
+
+      .brand {
+        align-items: center;
+        display: flex;
+        gap: 14px;
+        margin-bottom: 34px;
+      }
+
+      .mark {
+        background: #ffffff;
+        border-radius: 8px;
+        color: #1e5bff;
+        display: grid;
+        font-size: 20px;
+        font-weight: 900;
+        height: 48px;
+        place-items: center;
+        width: 48px;
+      }
+
+      .mark img {
+        display: block;
+        height: 48px;
+        width: 48px;
+      }
+
+      .brand-name {
+        font-size: 28px;
+        font-weight: 900;
+      }
+
+      h1 {
+        font-size: 52px;
+        line-height: 1;
+        margin: 0 0 18px;
+      }
+
+      .top p {
+        font-size: 19px;
+        line-height: 1.5;
+        margin: 0;
+        max-width: 455px;
+      }
+
+      .content {
+        padding: 36px 42px 42px;
+      }
+
+      h2 {
+        font-size: 23px;
+        margin: 0 0 18px;
+      }
+
+      .services {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: 32px;
+      }
+
+      .service {
+        align-items: center;
+        border: 1px solid #d9e0ea;
+        border-radius: 8px;
+        display: flex;
+        font-weight: 800;
+        min-height: 54px;
+        padding: 12px;
+      }
+
+      .service::before {
+        color: #1fb765;
+        content: "✓";
+        font-weight: 900;
+        margin-right: 10px;
+      }
+
+      .strip {
+        background: #f3f6f9;
+        border: 1px solid #d9e0ea;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        padding: 18px;
+      }
+
+      .strip strong {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 7px;
+      }
+
+      .strip span {
+        color: #5b667a;
+        line-height: 1.45;
+      }
+
+      .contact {
+        background: #172033;
+        border-radius: 8px;
+        color: #ffffff;
+        padding: 24px;
+      }
+
+      .contact h2 {
+        margin-bottom: 14px;
+      }
+
+      .line {
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 13px 0;
+      }
+
+      .line span:first-child {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .line span:last-child {
+        font-weight: 900;
+        text-align: right;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+
+        .flyer {
+          border: 0;
+          box-shadow: none;
+          min-height: 100vh;
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="flyer">
+      <section class="top">
+        <div class="brand">
+          <div class="mark"><img src="assets/julian-it-icon.svg" alt=""></div>
+          <div class="brand-name">Julian IT</div>
+        </div>
+        <h1>Computer repairs made simple.</h1>
+        <p>
+          Reliable computer repair and IT support for homes, students,
+          and small businesses.
+        </p>
+      </section>
+
+      <section class="content">
+        <h2>Services</h2>
+        <div class="services">
+          <div class="service">Laptop repairs</div>
+          <div class="service">Desktop repairs</div>
+          <div class="service">Virus removal</div>
+          <div class="service">Windows setup</div>
+          <div class="service">Computer upgrades</div>
+          <div class="service">Data backup</div>
+          <div class="service">Printer setup</div>
+          <div class="service">Wi-Fi support</div>
+        </div>
+
+        <div class="strip">
+          <strong>Fast. Honest. Local.</strong>
+          <span>
+            Send a WhatsApp with your computer type, the issue, and when it started.
+            Julian IT will reply with the next step.
+          </span>
+        </div>
+
+        <div class="contact">
+          <h2>Book a repair</h2>
+          <div class="line">
+            <span>Phone / WhatsApp</span>
+            <span>+27 72 596 8603</span>
+          </div>
+          <div class="line">
+            <span>Email</span>
+            <span>jptecksolutions269@gmail.com</span>
+          </div>
+          <div class="line">
+            <span>Area</span>
+            <span>Mossel Bay</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

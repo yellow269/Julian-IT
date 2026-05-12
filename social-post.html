@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Julian IT Social Post</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        align-items: center;
+        background: #dfe8f3;
+        display: grid;
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        justify-items: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 28px;
+      }
+      .post {
+        background: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 22px 50px rgba(23,32,51,.18);
+        display: grid;
+        height: min(90vw, 1080px);
+        overflow: hidden;
+        width: min(90vw, 1080px);
+      }
+      .visual {
+        background:
+          linear-gradient(180deg, rgba(30,91,255,.92), rgba(23,32,51,.96)),
+          url("assets/repair-workbench.svg");
+        background-position: center;
+        background-size: cover;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 72px;
+      }
+      .brand {
+        align-items: center;
+        display: flex;
+        gap: 18px;
+      }
+      .brand img {
+        background: #ffffff;
+        border-radius: 8px;
+        height: 72px;
+        padding: 8px;
+        width: 72px;
+      }
+      .brand strong {
+        font-size: 42px;
+      }
+      h1 {
+        font-size: clamp(58px, 8vw, 92px);
+        line-height: .98;
+        margin: 0 0 24px;
+        max-width: 760px;
+      }
+      p {
+        color: rgba(255,255,255,.82);
+        font-size: 30px;
+        line-height: 1.35;
+        margin: 0;
+        max-width: 740px;
+      }
+      .footer {
+        align-items: end;
+        display: flex;
+        gap: 20px;
+        justify-content: space-between;
+      }
+      .pill {
+        background: #1fb765;
+        border-radius: 999px;
+        color: #ffffff;
+        font-size: 25px;
+        font-weight: 900;
+        padding: 18px 26px;
+      }
+      .phone {
+        font-size: 30px;
+        font-weight: 900;
+        text-align: right;
+      }
+      @media print {
+        body { background: #ffffff; padding: 0; }
+        .post { box-shadow: none; height: 1080px; width: 1080px; }
+      }
+      @media (max-width: 760px) {
+        .visual { padding: 36px; }
+        .footer { align-items: flex-start; flex-direction: column; }
+        p, .phone { font-size: 22px; text-align: left; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="post">
+      <section class="visual">
+        <div class="brand">
+          <img src="assets/julian-it-icon.svg" alt="Julian IT icon">
+          <strong>Julian IT</strong>
+        </div>
+        <div>
+          <h1>Slow computer? Let’s fix it.</h1>
+          <p>Laptop repairs, virus removal, upgrades, Windows setup, printer setup, Wi-Fi help, and small business IT support.</p>
+        </div>
+        <div class="footer">
+          <div class="pill">Computer repairs made simple</div>
+          <div class="phone">WhatsApp: +27 72 596 8603</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
